@@ -3,7 +3,7 @@
 <br>
 
 <p align="center">
-    <a href="#"><img src=https://github.com/hyprwm/Hyprland/raw/main/assets/header.svg style="width: 180px;"></a>
+    <a href="#"><img src="https://github.com/hyprwm/Hyprland/raw/main/assets/logo/header.svg" style="width: 180px;"></a>
     <br>
     <br>
     <a href="#"><img src=assets/icons/arch.svg style="width: 50px;"></a> &nbsp;&nbsp;
